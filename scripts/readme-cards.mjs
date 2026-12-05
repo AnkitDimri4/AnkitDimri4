@@ -78,6 +78,11 @@ const PROJECTS = [
     tech: [["langchain", "LangGraph"], ["fastapi", "FastAPI"], ["postgresql", "PostgreSQL"], ["react", "React"]],
   },
   {
+    slug: "jollyrx", kind: "B2B · Zoho · Low-code", title: "JollyRx RFQ catalog", repo: "jollyrx-masked-rfq-catalog", live: true,
+    text: "Pharma buyers request quotes without learning which plant makes the product: real plant data stays in a private Zoho vault; only masked Node IDs reach the store.",
+    tech: [["database", "Zoho Creator"], ["server", "Deluge"], ["layout", "Zoho Commerce"], ["javascript", "JavaScript"]],
+  },
+  {
     slug: "rn-wallet", kind: "Mobile · Full stack · ML", title: "RN-Wallet", repo: "RN-WALLET", live: false,
     text: "Expense tracker on Express + PostgreSQL; an ML service sorts transactions into categories.",
     tech: [["react", "React Native"], ["postgresql", "PostgreSQL"], ["redis", "Redis"], ["fastapi", "FastAPI"]],
