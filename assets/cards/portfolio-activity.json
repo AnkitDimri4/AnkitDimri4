@@ -7,7 +7,7 @@
   "totals": {
     "commits": 943,
     "mergedPullRequests": 360,
-    "deployments": 747,
+    "deployments": 749,
     "productionDeploys": 323,
     "activeDays": 49
   },
@@ -267,7 +267,7 @@
     "2026-12-24": {
       "commits": 3,
       "pullRequests": 1,
-      "deployments": 2
+      "deployments": 4
     }
   }
 }
