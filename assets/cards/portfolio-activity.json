@@ -5,8 +5,8 @@
   "from": "2026-02-02",
   "to": "2026-12-25",
   "totals": {
-    "commits": 962,
-    "mergedPullRequests": 367,
+    "commits": 966,
+    "mergedPullRequests": 368,
     "deployments": 760,
     "productionDeploys": 328,
     "activeDays": 50
@@ -270,8 +270,8 @@
       "deployments": 13
     },
     "2026-12-25": {
-      "commits": 2,
-      "pullRequests": 1,
+      "commits": 6,
+      "pullRequests": 2,
       "deployments": 2
     }
   }
